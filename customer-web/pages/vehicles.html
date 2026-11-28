@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore LankaDrive's fleet of scooters, motorcycles, tuk-tuks, cars, SUVs, and vans across Sri Lanka.">
+  <title>Explore Our Vehicles - LankaDrive</title>
+  <link rel="stylesheet" href="../styles/common.css">
+  <link rel="stylesheet" href="../styles/header.css">
+  <link rel="stylesheet" href="../styles/footer.css">
+  <link rel="stylesheet" href="../styles/vehicles.css">
+</head>
+<body>
+  <!-- Shared Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="../index.html">
+        <span class="brand-logo-box">
+          <img src="#" alt="#">
+        </span>
+        <span class="brand-name">LankaDrive</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="nav-link" href="../index.html">Home</a>
+        <a class="nav-link active" href="vehicles.html" aria-current="page">Vehicles</a>
+        <a class="nav-link" href="../index.html#about">About Us</a>
+        <a class="nav-link" href="../index.html#contact">Contact Us</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="signin-btn" href="login.html">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4" />
+            <polyline stroke-linecap="round" stroke-linejoin="round" points="10 17 15 12 10 7" />
+            <line stroke-linecap="round" stroke-linejoin="round" x1="15" y1="12" x2="3" y2="12" />
+          </svg>
+          <span>Sign In</span>
+        </a>
+        <a class="profile-icon-link" href="login.html" aria-label="Traveler Profile">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 12a4.5 4.5 0 1 0-4.5-4.5A4.5 4.5 0 0 0 12 12Zm0 2.25c-4.14 0-7.5 2.02-7.5 4.5v.75a1 1 0 0 0 1 1h13a1 1 0 0 0 1-1v-.75c0-2.48-3.36-4.5-7.5-4.5Z" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Page Intro & Search Interface -->
+    <section class="catalog-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../index.html">Home</a>
+          <span class="breadcrumb-separator">/</span>
+          <span class="breadcrumb-current">Vehicles</span>
+        </nav>
+
+        <div class="catalog-header">
+          <span class="section-eyebrow">Islandwide Rental Fleet</span>
+          <h1 class="section-heading">Explore Our Vehicles</h1>
+          <p class="section-subtitle">
+            Curated scooters, motorcycles, classic tuk-tuks, cars, 4x4 SUVs, and touring vans across all eight Sri Lankan pickup hubs. Instant AAC permit endorsement included.
+          </p>
+        </div>
+
+        <!-- Vehicle Search Interface -->
+        <form class="search-bar-card" action="#" method="get">
+          <div class="search-bar-grid">
+            <div class="search-field">
+              <label class="search-label" for="search-hub">Pickup &amp; Return Hub</label>
+              <select class="search-input" id="search-hub" name="hub">
+                <option value="colombo-bia">Colombo Airport (Katunayake BIA)</option>
+                <option value="mirissa" selected>Mirissa Beach Coastal Hub</option>
+                <option value="galle">Galle Fort Heritage Hub</option>
+                <option value="ella">Ella Town Highlands Station</option>
+                <option value="kandy">Kandy Lake Central Hub</option>
+              </select>
+            </div>
+
+            <div class="search-field">
+              <label class="search-label" for="search-pickup-date">Pickup Date</label>
+              <input class="search-input" id="search-pickup-date" name="pickupDate" type="date" value="2026-12-10">
+            </div>
+
+            <div class="search-field">
+              <label class="search-label" for="search-return-date">Return Date</label>
+              <input class="search-input" id="search-return-date" name="returnDate" type="date" value="2026-12-14">
+            </div>
+
+            <div class="search-action">
+              <button class="btn btn-primary btn-full" type="submit">
+                <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <circle cx="11" cy="11" r="7" />
+                  <line stroke-linecap="round" x1="21" y1="21" x2="16.65" y2="16.65" />
+                </svg>
+                <span>Search Fleet</span>
+              </button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- Filtering Sidebar & Vehicle Listing Grid -->
+    <section class="catalog-body-section">
+      <div class="container catalog-layout">
+        <!-- Filter Sidebar -->
+        <aside class="filter-sidebar" aria-label="Vehicle filters">
+          <div class="filter-card">
+            <div class="filter-card-head">
+              <h2 class="filter-heading">Filter Fleet</h2>
+              <a class="filter-reset-link" href="vehicles.html">Reset All</a>
+            </div>
+
+            <form class="filter-form" action="#" method="get">
+              <!-- Category Filter -->
+              <fieldset class="filter-group">
+                <legend class="filter-group-title">Vehicle Category</legend>
+                <label class="filter-option">
+                  <input type="checkbox" name="category" value="scooters" checked>
+                  <span>Scooters</span>
+                </label>
+                <label class="filter-option">
+                  <input type="checkbox" name="category" value="motorcycles" checked>
+                  <span>Motorcycles</span>
+                </label>
+                <label class="filter-option">
+                  <input type="checkbox" name="category" value="tuktuks" checked>
+                  <span>Tuk-Tuks</span>
+                </label>
+                <label class="filter-option">
+                  <input type="checkbox" name="category" value="cars" checked>
+                  <span>Cars</span>
+                </label>
+                <label class="filter-option">
+                  <input type="checkbox" name="category" value="suvs" checked>
+                  <span>SUVs</span>
+                </label>
+                <label class="filter-option">
+                  <input type="checkbox" name="category" value="vans" checked>
+                  <span>Vans</span>
+                </label>
+              </fieldset>
+
+              <!-- Price Range Filter -->
+              <fieldset class="filter-group">
+                <legend class="filter-group-title">Daily Price Range (LKR)</legend>
+                <label class="filter-option">
+                  <input type="radio" name="price" value="all" checked>
+                  <span>All Prices</span>
+                </label>
+                <label class="filter-option">
+                  <input type="radio" name="price" value="under-6000">
+                  <span>Under LKR 6,000</span>
+                </label>
+                <label class="filter-option">
+                  <input type="radio" name="price" value="6000-15000">
+                  <span>LKR 6,000 &ndash; 15,000</span>
+                </label>
+                <label class="filter-option">
+                  <input type="radio" name="price" value="above-15000">
+                  <span>LKR 15,000+</span>
+                </label>
+              </fieldset>
+
+              <!-- Transmission Filter -->
+              <fieldset class="filter-group">
+                <legend class="filter-group-title">Transmission</legend>
+                <label class="filter-option">
+                  <input type="checkbox" name="transmission" value="automatic" checked>
+                  <span>Automatic</span>
+                </label>
+                <label class="filter-option">
+                  <input type="checkbox" name="transmission" value="manual" checked>
+                  <span>Manual</span>
+                </label>
+              </fieldset>
+
+              <!-- Fuel Type Filter -->
+              <fieldset class="filter-group">
+                <legend class="filter-group-title">Fuel Type</legend>
+                <label class="filter-option">
+                  <input type="checkbox" name="fuel" value="petrol" checked>
+                  <span>Petrol</span>
+                </label>
+                <label class="filter-option">
+                  <input type="checkbox" name="fuel" value="hybrid" checked>
+                  <span>Hybrid</span>
+                </label>
+                <label class="filter-option">
+                  <input type="checkbox" name="fuel" value="diesel" checked>
+                  <span>Diesel</span>
+                </label>
+              </fieldset>
+
+              <!-- Passenger Capacity Filter -->
+              <fieldset class="filter-group">
+                <legend class="filter-group-title">Passenger Capacity</legend>
+                <label class="filter-option">
+                  <input type="checkbox" name="capacity" value="1-2">
+                  <span>1&ndash;2 Riders</span>
+                </label>
+                <label class="filter-option">
+                  <input type="checkbox" name="capacity" value="3-4">
+                  <span>3&ndash;4 Passengers</span>
+                </label>
+                <label class="filter-option">
+                  <input type="checkbox" name="capacity" value="5-7">
+                  <span>5&ndash;7 Passengers</span>
+                </label>
+                <label class="filter-option">
+                  <input type="checkbox" name="capacity" value="8-plus">
+                  <span>8+ Group Touring</span>
+                </label>
+              </fieldset>
+
+              <button class="btn btn-primary btn-full" type="submit">Apply Filters</button>
+            </form>
+          </div>
+        </aside>
+
+        <!-- Listing Content -->
+        <div class="catalog-main">
+          <div class="catalog-toolbar">
+            <p class="catalog-count">Showing <strong>6 available vehicles</strong> across Sri Lanka</p>
+            <div class="catalog-sort">
+              <label for="sort-vehicles">Sort by:</label>
+              <select id="sort-vehicles" name="sort">
+                <option value="popular">Most Popular</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="vehicles-grid">
+            <!-- Vehicle Card 1: Scooter -->
+            <article class="vehicle-card">
+              <div class="vehicle-card-media">
+                <img src="#" alt="#">
+              </div>
+              <div class="vehicle-card-body">
+                <div class="vehicle-card-header">
+                  <span class="vehicle-card-category">Scooters</span>
+                  <h3 class="vehicle-card-title">Honda Dio 110cc</h3>
+                </div>
+                <div class="vehicle-card-specs">
+                  <span class="vehicle-spec-chip">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                      <circle cx="9" cy="7" r="4" />
+                    </svg>
+                    2 Riders
+                  </span>
+                  <span class="vehicle-spec-chip">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <circle cx="12" cy="12" r="3" />
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z" />
+                    </svg>
+                    Automatic
+                  </span>
+                  <span class="vehicle-spec-chip">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M3 22V6a2 2 0 0 1 2-2h7a2 2 0 0 1 2 2v16" />
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M14 10h2a2 2 0 0 1 2 2v5a2 2 0 0 0 2 2 2 2 0 0 0 2-2V9l-3-3" />
+                    </svg>
+                    Petrol
+                  </span>
+                </div>
+                <div class="vehicle-card-pricing">
+                  <span class="vehicle-price-label">Daily Rate</span>
+                  <div>
+                    <span class="vehicle-price-value">LKR 3,800</span>
+                    <span class="vehicle-price-unit">/ day</span>
+                  </div>
+                </div>
+                <div class="vehicle-card-actions">
+                  <a class="btn btn-secondary" href="vehicle-details.html">View Details</a>
+                  <a class="btn btn-primary" href="booking.html">Book Now</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Vehicle Card 2: Motorcycle -->
+            <article class="vehicle-card">
+              <div class="vehicle-card-media">
+                <img src="#" alt="#">
+              </div>
+              <div class="vehicle-card-body">
+                <div class="vehicle-card-header">
+                  <span class="vehicle-card-category">Motorcycles</span>
+                  <h3 class="vehicle-card-title">Yamaha FZ 150cc Explorer</h3>
+                </div>
+                <div class="vehicle-card-specs">
+                  <span class="vehicle-spec-chip">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                      <circle cx="9" cy="7" r="4" />
+                    </svg>
+                    2 Riders
+                  </span>
+                  <span class="vehicle-spec-chip">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <circle cx="12" cy="12" r="3" />
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z" />
+                    </svg>
+                    Manual
+                  </span>
+                  <span class="vehicle-spec-chip">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M3 22V6a2 2 0 0 1 2-2h7a2 2 0 0 1 2 2v16" />
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M14 10h2a2 2 0 0 1 2 2v5a2 2 0 0 0 2 2 2 2 0 0 0 2-2V9l-3-3" />
+                    </svg>
+                    Petrol
+                  </span>
+                </div>
+                <div class="vehicle-card-pricing">
+                  <span class="vehicle-price-label">Daily Rate</span>
+                  <div>
+                    <span class="vehicle-price-value">LKR 5,500</span>
+                    <span class="vehicle-price-unit">/ day</span>
+                  </div>
+                </div>
+                <div class="vehicle-card-actions">
+                  <a class="btn btn-secondary" href="vehicle-details.html">View Details</a>
+                  <a class="btn btn-primary" href="booking.html">Book Now</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Vehicle Card 3: Tuk-Tuk -->
+            <article class="vehicle-card">
+              <div class="vehicle-card-media">
+                <img src="#" alt="#">
+              </div>
+              <div class="vehicle-card-body">
+                <div class="vehicle-card-header">
+                  <span class="vehicle-card-category">Tuk-Tuks</span>
+                  <h3 class="vehicle-card-title">Bajaj RE 4S Classic Tuk-Tuk</h3>
+                </div>
+                <div class="vehicle-card-specs">
+                  <span class="vehicle-spec-chip">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                      <circle cx="9" cy="7" r="4" />
+                    </svg>
+                    3 Passengers
+                  </span>
+                  <span class="vehicle-spec-chip">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <circle cx="12" cy="12" r="3" />
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z" />
+                    </svg>
+                    Manual
+                  </span>
+                  <span class="vehicle-spec-chip">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M3 22V6a2 2 0 0 1 2-2h7a2 2 0 0 1 2 2v16" />
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M14 10h2a2 2 0 0 1 2 2v5a2 2 0 0 0 2 2 2 2 0 0 0 2-2V9l-3-3" />
+                    </svg>
+                    Petrol
+                  </span>
+                </div>
+                <div class="vehicle-card-pricing">
+                  <span class="vehicle-price-label">Daily Rate</span>
+                  <div>
+                    <span class="vehicle-price-value">LKR 5,800</span>
+                    <span class="vehicle-price-unit">/ day</span>
+                  </div>
+                </div>
+                <div class="vehicle-card-actions">
+                  <a class="btn btn-secondary" href="vehicle-details.html">View Details</a>
+                  <a class="btn btn-primary" href="booking.html">Book Now</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Vehicle Card 4: Car -->
+            <article class="vehicle-card">
+              <div class="vehicle-card-media">
+                <img src="#" alt="#">
+              </div>
+              <div class="vehicle-card-body">
+                <div class="vehicle-card-header">
+                  <span class="vehicle-card-category">Cars</span>
+                  <h3 class="vehicle-card-title">Suzuki Wagon R FX Hybrid</h3>
+                </div>
+                <div class="vehicle-card-specs">
+                  <span class="vehicle-spec-chip">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                      <circle cx="9" cy="7" r="4" />
+                    </svg>
+                    5 Passengers
+                  </span>
+                  <span class="vehicle-spec-chip">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <circle cx="12" cy="12" r="3" />
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z" />
+                    </svg>
+                    Automatic
+                  </span>
+                  <span class="vehicle-spec-chip">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
+                    </svg>
+                    Hybrid
+                  </span>
+                </div>
+                <div class="vehicle-card-pricing">
+                  <span class="vehicle-price-label">Daily Rate</span>
+                  <div>
+                    <span class="vehicle-price-value">LKR 10,500</span>
+                    <span class="vehicle-price-unit">/ day</span>
+                  </div>
+                </div>
+                <div class="vehicle-card-actions">
+                  <a class="btn btn-secondary" href="vehicle-details.html">View Details</a>
+                  <a class="btn btn-primary" href="booking.html">Book Now</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Vehicle Card 5: SUV -->
+            <article class="vehicle-card">
+              <div class="vehicle-card-media">
+                <img src="#" alt="#">
+              </div>
+              <div class="vehicle-card-body">
+                <div class="vehicle-card-header">
+                  <span class="vehicle-card-category">SUVs</span>
+                  <h3 class="vehicle-card-title">Suzuki Jimny 4x4 Overland</h3>
+                </div>
+                <div class="vehicle-card-specs">
+                  <span class="vehicle-spec-chip">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                      <circle cx="9" cy="7" r="4" />
+                    </svg>
+                    4 Passengers
+                  </span>
+                  <span class="vehicle-spec-chip">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <circle cx="12" cy="12" r="3" />
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z" />
+                    </svg>
+                    Automatic
+                  </span>
+                  <span class="vehicle-spec-chip">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M3 22V6a2 2 0 0 1 2-2h7a2 2 0 0 1 2 2v16" />
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M14 10h2a2 2 0 0 1 2 2v5a2 2 0 0 0 2 2 2 2 0 0 0 2-2V9l-3-3" />
+                    </svg>
+                    Petrol
+                  </span>
+                </div>
+                <div class="vehicle-card-pricing">
+                  <span class="vehicle-price-label">Daily Rate</span>
+                  <div>
+                    <span class="vehicle-price-value">LKR 18,500</span>
+                    <span class="vehicle-price-unit">/ day</span>
+                  </div>
+                </div>
+                <div class="vehicle-card-actions">
+                  <a class="btn btn-secondary" href="vehicle-details.html">View Details</a>
+                  <a class="btn btn-primary" href="booking.html">Book Now</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Vehicle Card 6: Van -->
+            <article class="vehicle-card">
+              <div class="vehicle-card-media">
+                <img src="#" alt="#">
+              </div>
+              <div class="vehicle-card-body">
+                <div class="vehicle-card-header">
+                  <span class="vehicle-card-category">Vans</span>
+                  <h3 class="vehicle-card-title">Toyota KDH High-Roof Van</h3>
+                </div>
+                <div class="vehicle-card-specs">
+                  <span class="vehicle-spec-chip">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                      <circle cx="9" cy="7" r="4" />
+                    </svg>
+                    12 Passengers
+                  </span>
+                  <span class="vehicle-spec-chip">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <circle cx="12" cy="12" r="3" />
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z" />
+                    </svg>
+                    Automatic
+                  </span>
+                  <span class="vehicle-spec-chip">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M3 22V6a2 2 0 0 1 2-2h7a2 2 0 0 1 2 2v16" />
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M14 10h2a2 2 0 0 1 2 2v5a2 2 0 0 0 2 2 2 2 0 0 0 2-2V9l-3-3" />
+                    </svg>
+                    Diesel
+                  </span>
+                </div>
+                <div class="vehicle-card-pricing">
+                  <span class="vehicle-price-label">Daily Rate</span>
+                  <div>
+                    <span class="vehicle-price-value">LKR 24,000</span>
+                    <span class="vehicle-price-unit">/ day</span>
+                  </div>
+                </div>
+                <div class="vehicle-card-actions">
+                  <a class="btn btn-secondary" href="vehicle-details.html">View Details</a>
+                  <a class="btn btn-primary" href="booking.html">Book Now</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Footer -->
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <span class="footer-brand-title">LankaDrive</span>
+          <p class="footer-description">
+            Premium overland transport across Sri Lanka. Curated self-drive rentals and licensed private chauffeur services with 24/7 tourist assistance.
+          </p>
+          <div class="security-badge">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 3l7 3v6c0 5-3.5 8.5-7 9.5-3.5-1-7-4.5-7-9.5V6l7-3z" />
+              <polyline stroke-linecap="round" stroke-linejoin="round" points="9 12 11 14 15 10" />
+            </svg>
+            <span>SSL 256-Bit Encrypted Secure Booking</span>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-col-heading">Quick Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="vehicles.html">Fleet &amp; Rates</a></li>
+            <li><a href="vehicles.html">Private Chauffeur Tour</a></li>
+            <li><a href="../index.html#about">Self-Drive Permit Guide</a></li>
+            <li><a href="../index.html#about">Rental Protection Plans</a></li>
+            <li><a href="../index.html#contact">Cancellation Policy</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-heading">Islandwide Pickup Hubs</h4>
+          <ul class="footer-hub-list">
+            <li class="footer-hub-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z" />
+              </svg>
+              <span>Colombo Airport BIA (Katunayake)</span>
+            </li>
+            <li class="footer-hub-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 22s7-6.5 7-12a7 7 0 1 0-14 0c0 5.5 7 12 7 12z" />
+                <circle cx="12" cy="10" r="2.5" />
+              </svg>
+              <span>Kandy Lake Central Hub</span>
+            </li>
+            <li class="footer-hub-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 17c3-3 6-3 9 0s6 3 9 0" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 12l7-8 7 8" />
+              </svg>
+              <span>Mirissa Beach Coastal Hub</span>
+            </li>
+            <li class="footer-hub-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 19l6-9 4 5 3-4 5 8H3z" />
+              </svg>
+              <span>Ella Town Highlands Station</span>
+            </li>
+            <li class="footer-hub-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 21V9l4-2 4 2 4-2 4 2v12" />
+              </svg>
+              <span>Galle Fort Heritage Hub</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer-assistance">
+          <h4 class="footer-col-heading">Tourist Assistance</h4>
+          <div class="hotline-card">
+            <span class="hotline-label">24/7 Emergency Hotline</span>
+            <a class="hotline-number" href="tel:+94112345678">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 0 1-2.18 2A19.8 19.8 0 0 1 3.08 5.18 2 2 0 0 1 5.06 3h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.11L9.09 10.9a16 16 0 0 0 4 4l1.27-1.22a2 2 0 0 1 2.11-.45c.9.34 1.84.58 2.8.7A2 2 0 0 1 22 16.92z" />
+              </svg>
+              <span>+94 11 234 5678</span>
+            </a>
+          </div>
+          <p class="hotline-note">Direct WhatsApp dispatch available for international travelers on arrival.</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2025 LankaDrive Mobility Ltd. All rights reserved.</p>
+        <div class="footer-legal-links">
+          <span>Sri Lanka Tourism Development Authority (SLTDA) Certified</span>
+          <span>&bull;</span>
+          <a href="../index.html#about">Privacy Policy</a>
+          <span>&bull;</span>
+          <a href="../index.html#contact">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sign in to your LankaDrive traveler account to manage Sri Lanka vehicle bookings and AAC permits.">
+  <title>Sign In - LankaDrive</title>
+  <link rel="stylesheet" href="../styles/common.css">
+  <link rel="stylesheet" href="../styles/login.css">
+</head>
+<body class="auth-page">
+  <header class="auth-header">
+    <div class="container auth-header-inner">
+      <a class="auth-brand" href="../index.html">
+        <span class="auth-logo-box">
+          <img src="#" alt="#">
+        </span>
+        <div>
+          <span class="auth-brand-title">LankaDrive</span>
+          <span class="auth-brand-subtitle">Sri Lanka Tourist Mobility</span>
+        </div>
+      </a>
+
+      <a class="auth-back-link" href="../index.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <line stroke-linecap="round" stroke-linejoin="round" x1="19" y1="12" x2="5" y2="12" />
+          <polyline stroke-linecap="round" stroke-linejoin="round" points="12 19 5 12 12 5" />
+        </svg>
+        <span>Back to Home</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="auth-main">
+    <section class="auth-card" aria-labelledby="login-heading">
+      <div class="auth-badge">Instant AAC Permit &amp; Booking Access</div>
+
+      <div class="auth-card-header">
+        <h1 class="auth-title" id="login-heading">Welcome Back, Traveler</h1>
+        <p class="auth-subtitle">
+          Sign in to manage your Sri Lanka vehicle reservations, IDP endorsements, and hub pickups.
+        </p>
+      </div>
+
+      <form class="auth-form" action="../index.html" method="post">
+        <div class="auth-field">
+          <label class="auth-label" for="login-email">Email Address</label>
+          <input class="auth-input" id="login-email" name="email" type="email" placeholder="traveler@gmail.com" required>
+        </div>
+
+        <div class="auth-field">
+          <div class="auth-label-row">
+            <label class="auth-label" for="login-password">Password</label>
+            <a class="auth-inline-link" href="#forgot-password">Forgot Password?</a>
+          </div>
+          <input class="auth-input" id="login-password" name="password" type="password" placeholder="Enter your password" required>
+        </div>
+
+        <label class="auth-checkbox-row">
+          <input type="checkbox" name="remember">
+          <span>Remember me on this device</span>
+        </label>
+
+        <button class="btn btn-primary btn-full auth-submit-btn" type="submit">
+          <span>Sign In</span>
+          <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line stroke-linecap="round" stroke-linejoin="round" x1="5" y1="12" x2="19" y2="12" />
+            <polyline stroke-linecap="round" stroke-linejoin="round" points="12 5 19 12 12 19" />
+          </svg>
+        </button>
+      </form>
+
+      <div class="auth-footer-switch">
+        <p>Don't have an account? <a href="register.html">Register</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="auth-footer">
+    <p>&copy; 2025 LankaDrive Mobility Ltd. All rights reserved. &bull; <a href="../index.html#about">Privacy Policy</a> &bull; <a href="../index.html#contact">Rental Terms</a></p>
+  </footer>
+</body>
+</html>

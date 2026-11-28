@@ -1,0 +1,678 @@
+<!DOCTYPE html><html class="scroll-smooth" lang="en"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_standard" name="shell-type"><title>LankaDrive - Sri Lanka Tourist Vehicle Rental Service</title><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+          "primary-container": "#15803d",
+          "outline": "#6f7a6e",
+          "on-secondary-container": "#6f5900",
+          "on-secondary-fixed": "#231b00",
+          "on-surface": "#111c2d",
+          "on-secondary-fixed-variant": "#574500",
+          "on-primary-fixed": "#00210a",
+          "secondary-fixed-dim": "#eec200",
+          "surface-container-high": "#dee8ff",
+          "surface-dim": "#cfdaf2",
+          "primary-fixed": "#95f8a7",
+          "secondary-container": "#fed01b",
+          "on-primary-fixed-variant": "#005323",
+          "on-tertiary-container": "#fff1f1",
+          "on-secondary": "#ffffff",
+          "tertiary-fixed": "#ffd9dd",
+          "primary": "#00652c",
+          "primary-fixed-dim": "#79db8d",
+          "surface-container-lowest": "#ffffff",
+          "surface": "#f9f9ff",
+          "inverse-primary": "#79db8d",
+          "surface-tint": "#006d30",
+          "on-primary": "#ffffff",
+          "on-tertiary-fixed": "#400013",
+          "error": "#ba1a1a",
+          "tertiary-fixed-dim": "#ffb2bd",
+          "surface-variant": "#d8e3fb",
+          "on-error": "#ffffff",
+          "inverse-surface": "#263143",
+          "tertiary-container": "#b64c62",
+          "surface-container-low": "#f0f3ff",
+          "on-tertiary": "#ffffff",
+          "surface-container": "#e7eeff",
+          "on-tertiary-fixed-variant": "#81233b",
+          "background": "#f9f9ff",
+          "surface-container-highest": "#d8e3fb",
+          "error-container": "#ffdad6",
+          "secondary-fixed": "#ffe083",
+          "inverse-on-surface": "#ecf1ff",
+          "on-background": "#111c2d",
+          "on-primary-container": "#d3ffd5",
+          "secondary": "#735c00",
+          "tertiary": "#97344a",
+          "on-error-container": "#93000a",
+          "surface-bright": "#f9f9ff",
+          "outline-variant": "#becabc",
+          "on-surface-variant": "#3f493f"
+        },
+        "borderRadius": {
+          "DEFAULT": "0.25rem",
+          "lg": "0.5rem",
+          "xl": "0.75rem",
+          "full": "9999px"
+        },
+        "spacing": {
+          "space-sm": "0.5rem",
+          "margin-desktop": "3rem",
+          "space-lg": "1.5rem",
+          "space-xs": "0.25rem",
+          "margin": "2rem",
+          "gutter": "1.5rem",
+          "space-md": "1rem",
+          "space-xl": "2.5rem",
+          "margin-mobile": "1rem",
+          "gutter-sm": "1rem"
+        },
+        "fontFamily": {
+          "body-md": ["Plus Jakarta Sans"],
+          "label-md": ["Plus Jakarta Sans"],
+          "label-sm": ["Plus Jakarta Sans"],
+          "headline-md": ["Plus Jakarta Sans"],
+          "display-hero": ["Plus Jakarta Sans"],
+          "body-sm": ["Plus Jakarta Sans"],
+          "title-md": ["Plus Jakarta Sans"],
+          "headline-lg": ["Plus Jakarta Sans"],
+          "headline-sm": ["Plus Jakarta Sans"],
+          "label-lg": ["Plus Jakarta Sans"],
+          "headline-lg-mobile": ["Plus Jakarta Sans"],
+          "display-hero-mobile": ["Plus Jakarta Sans"],
+          "body-lg": ["Plus Jakarta Sans"]
+        },
+        "fontSize": {
+          "body-md": ["14px", {"lineHeight": "22px", "fontWeight": "400"}],
+          "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600"}],
+          "label-sm": ["11px", {"lineHeight": "14px", "letterSpacing": "0.05em", "fontWeight": "700"}],
+          "headline-md": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+          "display-hero": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.03em", "fontWeight": "700"}],
+          "body-sm": ["13px", {"lineHeight": "18px", "fontWeight": "400"}],
+          "title-md": ["18px", {"lineHeight": "26px", "fontWeight": "600"}],
+          "headline-lg": ["36px", {"lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+          "headline-sm": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+          "label-lg": ["14px", {"lineHeight": "20px", "fontWeight": "600"}],
+          "headline-lg-mobile": ["26px", {"lineHeight": "34px", "letterSpacing": "-0.015em", "fontWeight": "700"}],
+          "display-hero-mobile": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+          "body-lg": ["16px", {"lineHeight": "26px", "fontWeight": "400"}]
+        }
+      }
+    }
+  };</script></head><body class="bg-surface text-on-surface font-body-md text-body-md antialiased min-h-screen flex flex-col"><header class="fixed top-0 left-0 right-0 z-50 bg-surface/90 backdrop-blur-md border-b border-[#E2E8F0] shadow-[0_1px_8px_rgba(0,0,0,0.03)]"><div class="h-20 max-w-[1280px] mx-auto px-margin-mobile lg:px-margin-desktop flex items-center justify-between"><div class="flex items-center gap-space-sm"><img alt="LankaDrive Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrBHIpJ13TZoPXnQUqVdZZuqfXKVLVJhH_Kuz6Av4yxeKbkzWFk5tvBSKWCmtbI921w4b40gybEurrxu2Jl_CJXcuvYrTTinbHu92t35lWivUReSuJn2gnvXOC0YzPWP3FeT_FEyfCbBON-ixkLC1Y78KtIdynSjbENlZ3WNuWksuBs0et2fG8zd6XviMD1-gUNZzNF8alLeEs14Laed3G5oRzpoC6Ogx3MB3D_x3KdG"><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight font-bold">LankaDrive</span></div><nav class="hidden md:flex items-center gap-space-xl" data-active-classes="text-primary font-bold"><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors" data-path="home" href="#">Home</a><a class="font-label-lg text-label-lg hover:text-on-surface transition-colors text-primary font-bold" data-path="vehicles" href="#">Vehicles</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors" data-path="about-us" href="#">About Us</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors" data-path="contact-us" href="#">Contact Us</a></nav><div class="flex items-center gap-space-md"><a class="inline-flex items-center gap-space-xs px-space-lg py-space-sm rounded-lg border border-[#E2E8F0] bg-surface-container-lowest text-on-surface hover:bg-surface-container-low hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="login" href="#"><span class="material-symbols-outlined text-[18px] text-outline">login</span><span>Sign In</span></a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-surface flex-1"><div class="flex flex-col w-full">
+<!-- Vehicle Page Hero & Main Search Container -->
+<section class="w-full bg-surface-container-lowest pt-space-xl pb-space-lg">
+<div class="max-w-[1280px] mx-auto px-margin-mobile lg:px-margin-desktop">
+<!-- Breadcrumb -->
+<nav aria-label="Breadcrumb" class="flex items-center gap-space-xs text-on-surface-variant font-label-md text-label-md mb-space-sm">
+<a class="hover:text-primary transition-colors" href="#">Home</a>
+<span class="material-symbols-outlined text-[14px] text-outline-variant">chevron_right</span>
+<span class="text-primary font-semibold">Vehicles</span>
+</nav>
+<!-- Headline Block -->
+<div class="max-w-3xl mb-space-xl">
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight mb-space-xs">
+          Choose Your Ride Across Sri Lanka
+        </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+          Curated scooters, authentic tuk-tuks, and overland vehicles equipped for coastal highways and highland climbs. Instant AAC permit endorsement support included.
+        </p>
+</div>
+<!-- Horizontal Search & Availability Bar -->
+<div class="bg-surface-container-lowest rounded-xl shadow-md p-space-md lg:p-space-lg mb-space-xl">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-md items-end">
+<!-- Column 1: Hub Selector -->
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-sm text-label-sm text-outline uppercase tracking-wider flex items-center gap-1" for="pickup-loc">
+<span class="material-symbols-outlined text-[16px] text-primary">location_on</span>
+              Pickup &amp; Return Hub
+            </label>
+<div class="relative bg-surface-container-low rounded-lg">
+<select class="w-full appearance-none bg-transparent px-space-md py-space-sm pr-10 text-on-surface font-title-md text-body-md font-medium focus:outline-none cursor-pointer" id="pickup-loc">
+<option selected="" value="mirissa">Mirissa Coastal Hub</option>
+<option value="galle">Galle Fort Heritage Hub</option>
+<option value="ella">Ella Highlands Station</option>
+<option value="kandy">Kandy Lake Central Hub</option>
+<option value="colombo">Colombo Airport BIA (Katunayake)</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-outline pointer-events-none text-[20px]">
+                expand_more
+              </span>
+</div>
+</div>
+<!-- Column 2: Pickup Date -->
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-sm text-label-sm text-outline uppercase tracking-wider flex items-center gap-1" for="pickup-date">
+<span class="material-symbols-outlined text-[16px] text-primary">calendar_today</span>
+              Pickup Date
+            </label>
+<div class="flex items-center gap-space-xs bg-surface-container-low rounded-lg px-space-md py-space-sm">
+<span class="font-title-md text-body-md font-medium text-on-surface">Thu, Oct 24, 2024</span>
+<span class="material-symbols-outlined text-[18px] text-outline ml-auto">edit_calendar</span>
+</div>
+</div>
+<!-- Column 3: Return Date -->
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-sm text-label-sm text-outline uppercase tracking-wider flex items-center gap-1" for="return-date">
+<span class="material-symbols-outlined text-[16px] text-primary">event_available</span>
+              Return Date
+            </label>
+<div class="flex items-center gap-space-xs bg-surface-container-low rounded-lg px-space-md py-space-sm">
+<span class="font-title-md text-body-md font-medium text-on-surface">Mon, Oct 28, 2024</span>
+<span class="material-symbols-outlined text-[18px] text-outline ml-auto">edit_calendar</span>
+</div>
+</div>
+<!-- Column 4: Duration Badge & Action Button -->
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between pb-space-xs">
+<span class="inline-flex items-center gap-1 bg-on-primary-container text-on-primary-fixed-variant px-space-sm py-0.5 rounded-full font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[14px]">timelapse</span>
+                Selected: 4 Days
+              </span>
+<span class="font-label-sm text-label-sm text-outline">Unlimited Km</span>
+</div>
+<button class="w-full inline-flex items-center justify-center gap-space-xs bg-primary text-on-primary px-space-lg py-space-sm rounded-lg font-label-lg text-label-lg font-semibold hover:bg-primary-container transition-colors shadow-sm" type="button">
+<span class="material-symbols-outlined text-[18px]">manage_search</span>
+<span>Update Fleet Search</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Filter & Sort Segment -->
+<section class="w-full bg-surface py-space-md">
+<div class="max-w-[1280px] mx-auto px-margin-mobile lg:px-margin-desktop">
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-md">
+<!-- Category Filter Pills -->
+<div class="flex items-center gap-space-xs overflow-x-auto pb-1 scrollbar-none" role="tablist">
+<button aria-selected="true" class="inline-flex items-center gap-1.5 px-space-md py-space-xs rounded-full bg-primary text-on-primary font-label-lg text-label-lg font-semibold shadow-sm shrink-0" role="tab" type="button">
+<span class="material-symbols-outlined text-[16px]">grid_view</span>
+            All Vehicles (18)
+          </button>
+<button aria-selected="false" class="inline-flex items-center gap-1.5 px-space-md py-space-xs rounded-full bg-surface-container-lowest text-on-surface-variant hover:bg-surface-container-low font-label-lg text-label-lg font-medium shadow-sm transition-colors shrink-0" role="tab" type="button">
+<span class="material-symbols-outlined text-[16px]">moped</span>
+            Scooters (8)
+          </button>
+<button aria-selected="false" class="inline-flex items-center gap-1.5 px-space-md py-space-xs rounded-full bg-surface-container-lowest text-on-surface-variant hover:bg-surface-container-low font-label-lg text-label-lg font-medium shadow-sm transition-colors shrink-0" role="tab" type="button">
+<span class="material-symbols-outlined text-[16px]">electric_rickshaw</span>
+            Three-Wheelers / Tuk-Tuks (4)
+          </button>
+<button aria-selected="false" class="inline-flex items-center gap-1.5 px-space-md py-space-xs rounded-full bg-surface-container-lowest text-on-surface-variant hover:bg-surface-container-low font-label-lg text-label-lg font-medium shadow-sm transition-colors shrink-0" role="tab" type="button">
+<span class="material-symbols-outlined text-[16px]">directions_car</span>
+            Cars &amp; Vans (6)
+          </button>
+</div>
+<!-- Sorting & Local Endorsement Switch -->
+<div class="flex items-center flex-wrap gap-space-md shrink-0">
+
+<div class="flex items-center gap-space-xs bg-surface-container-lowest px-space-md py-space-xs rounded-full shadow-sm">
+<span class="font-label-sm text-label-sm text-outline">Sort:</span>
+<select class="bg-transparent font-label-md text-label-md text-on-surface font-semibold focus:outline-none cursor-pointer">
+<option>Price: Low to High</option>
+<option>Most Popular</option>
+<option>High Clearance / 4x4</option>
+</select>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 3-Column Vehicle Grid (6 Distinct Units) -->
+<section class="w-full bg-surface py-space-lg">
+<div class="max-w-[1280px] mx-auto px-margin-mobile lg:px-margin-desktop">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<!-- CARD 1: Honda Dio 110cc -->
+<div class="bg-surface-container-lowest rounded-xl shadow-md overflow-hidden flex flex-col group hover:shadow-xl transition-shadow duration-300">
+<!-- Image Inset Container -->
+<div class="relative bg-surface-container-low p-space-md aspect-[16/10] overflow-hidden flex items-center justify-center">
+<img class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300" data-alt="Clean studio shot of a modern Honda Dio automatic scooter in matte slate grey parked on a white background with crisp shadows, showroom quality lighting, Sri Lanka island transit style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDdgz_7jyMA_gYpLQFAS8Apoe5Qg_8NwEuj0fKjj-a1le90cm7wZus_FplvxMEm-ZMP44cwlOrh2vPILPJERMHlXQSQKEMMRrGbwlfD3dnniEFzvfVohVzj0fhZbCaMx4l5dQUQ8l8oUdqCrkz63SIFAc9WBSMN7gRkx_G9cAXOQyisIH5sBIVtTLuyEhu2tsdQ6jYZ58rhv8eumJEY09xrT5KFw0MrO7GX7mB_FVQ">
+<div class="absolute top-3 left-3 bg-secondary-container text-on-secondary-fixed font-label-sm text-label-sm font-bold px-space-sm py-0.5 rounded-full flex items-center gap-1 shadow-sm">
+<span class="material-symbols-outlined text-[14px]">sunny</span>
+              Popular in Mirissa &amp; Weligama
+            </div>
+<div class="absolute bottom-3 right-3 bg-surface-container-lowest/90 backdrop-blur px-2 py-0.5 rounded font-label-sm text-label-sm text-outline flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px] text-secondary">star</span>
+<span>4.9 (184 reviews)</span>
+</div>
+</div>
+<!-- Body Info -->
+<div class="p-space-lg flex flex-col flex-1">
+<div class="flex items-start justify-between gap-space-xs mb-space-xs">
+<div>
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider block">Automatic Scooter</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Honda Dio 110cc</h3>
+</div>
+<span class="inline-flex items-center px-2 py-0.5 rounded bg-surface-container text-primary text-label-sm font-semibold">Self-Drive</span>
+</div>
+<!-- Specs Chips -->
+<div class="flex flex-wrap gap-1.5 my-space-sm font-label-sm text-label-sm text-on-surface-variant">
+<span class="px-2 py-1 rounded bg-surface-container-low flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-outline">speed</span> Automatic
+              </span>
+<span class="px-2 py-1 rounded bg-surface-container-low flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-outline">local_gas_station</span> 45 km/l
+              </span>
+<span class="px-2 py-1 rounded bg-surface-container-low flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-outline">usb</span> USB Charger
+              </span>
+</div>
+<!-- Price Cluster -->
+<div class="bg-surface-container-low/60 rounded-lg p-space-sm flex items-baseline justify-between mb-space-sm">
+<div>
+<span class="font-label-md text-label-md text-outline">$12 / day</span>
+<span class="text-label-sm text-outline block">Daily rate</span>
+</div>
+<div class="text-right">
+<span class="font-headline-md text-headline-md font-bold text-primary">$48</span>
+<span class="font-label-sm text-label-sm text-primary font-semibold block">Total for 4 Days</span>
+</div>
+</div>
+<!-- Inclusions Box -->
+<div class="bg-surface-container-low rounded-lg p-space-sm font-body-sm text-body-sm text-on-surface-variant space-y-1 mb-space-md">
+<div class="flex items-center gap-1.5 text-primary">
+<span class="material-symbols-outlined text-[16px]">check_circle</span>
+<span class="text-on-surface font-medium">IDP + AAC Sri Lanka Permit Endorsed</span>
+</div>
+<div class="flex items-center gap-1.5 text-primary">
+<span class="material-symbols-outlined text-[16px]">check_circle</span>
+<span>2 Clean Helmets &amp; Phone Mount included</span>
+</div>
+<div class="flex items-center gap-1.5 text-primary">
+<span class="material-symbols-outlined text-[16px]">check_circle</span>
+<span>$50 Refundable Security Deposit</span>
+</div>
+</div>
+<!-- Action -->
+<button class="w-full mt-auto inline-flex items-center justify-center gap-space-xs bg-primary text-on-primary py-space-sm rounded-lg font-label-lg text-label-lg font-semibold hover:bg-primary-container transition-colors" type="button">
+<span>Book Now</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- CARD 2: TVS Ntorq 125cc Race Edition -->
+<div class="bg-surface-container-lowest rounded-xl shadow-md overflow-hidden flex flex-col group hover:shadow-xl transition-shadow duration-300">
+<div class="relative bg-surface-container-low p-space-md aspect-[16/10] overflow-hidden flex items-center justify-center">
+<img class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300" data-alt="Profile angle of high performance TVS Ntorq 125cc Race Edition scooter in sporty black and red graphics with rugged road tires, high clearance for hill stations, pristine daylight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC3u148dFJiKzlDcGlirITDjjsZERl-SvKfJ6RDSEu9LC7WbbqIPFkmbHIbHwlQ6yCmF4Kld8BUDDwcqkxFOpdG5bZnjGegJJj85Ri1iw54ZA2P3Ualk4RRDEp2TrJpHHnH-3yxL0YY_a0IJY44-E3v3-nYHdJJZMo9i9fz2BIdmPBbmjJP_YS-sFDjpBIGcUwslLqo7QGDso8JrFGNJNuw-zypIORLeUAQ22ldaQc">
+<div class="absolute top-3 left-3 bg-secondary-container text-on-secondary-fixed font-label-sm text-label-sm font-bold px-space-sm py-0.5 rounded-full flex items-center gap-1 shadow-sm">
+<span class="material-symbols-outlined text-[14px]">landscape</span>
+              Best for Ella Hills
+            </div>
+<div class="absolute bottom-3 right-3 bg-surface-container-lowest/90 backdrop-blur px-2 py-0.5 rounded font-label-sm text-label-sm text-outline flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px] text-secondary">star</span>
+<span>4.95 (96 reviews)</span>
+</div>
+</div>
+<div class="p-space-lg flex flex-col flex-1">
+<div class="flex items-start justify-between gap-space-xs mb-space-xs">
+<div>
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider block">High Torque Scooter</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">TVS Ntorq 125cc Race Edition</h3>
+</div>
+<span class="inline-flex items-center px-2 py-0.5 rounded bg-surface-container text-primary text-label-sm font-semibold">Self-Drive</span>
+</div>
+<div class="flex flex-wrap gap-1.5 my-space-sm font-label-sm text-label-sm text-on-surface-variant">
+<span class="px-2 py-1 rounded bg-surface-container-low flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-outline">tune</span> 125cc Disc
+              </span>
+<span class="px-2 py-1 rounded bg-surface-container-low flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-outline">two_wheeler</span> Dual Visor Helmets
+              </span>
+<span class="px-2 py-1 rounded bg-surface-container-low flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-outline">trending_up</span> Hill Climb Tuned
+              </span>
+</div>
+<div class="bg-surface-container-low/60 rounded-lg p-space-sm flex items-baseline justify-between mb-space-sm">
+<div>
+<span class="font-label-md text-label-md text-outline">$15 / day</span>
+<span class="text-label-sm text-outline block">Daily rate</span>
+</div>
+<div class="text-right">
+<span class="font-headline-md text-headline-md font-bold text-primary">$60</span>
+<span class="font-label-sm text-label-sm text-primary font-semibold block">Total for 4 Days</span>
+</div>
+</div>
+<div class="bg-surface-container-low rounded-lg p-space-sm font-body-sm text-body-sm text-on-surface-variant space-y-1 mb-space-md">
+<div class="flex items-center gap-1.5 text-primary">
+<span class="material-symbols-outlined text-[16px]">check_circle</span>
+<span class="text-on-surface font-medium">IDP + AAC Local Permit pre-verified</span>
+</div>
+<div class="flex items-center gap-1.5 text-primary">
+<span class="material-symbols-outlined text-[16px]">check_circle</span>
+<span>2 Helmets with Visor + Toolkit</span>
+</div>
+<div class="flex items-center gap-1.5 text-primary">
+<span class="material-symbols-outlined text-[16px]">check_circle</span>
+<span>$50 Refundable Deposit / Zero Excess option</span>
+</div>
+</div>
+<button class="w-full mt-auto inline-flex items-center justify-center gap-space-xs bg-primary text-on-primary py-space-sm rounded-lg font-label-lg text-label-lg font-semibold hover:bg-primary-container transition-colors" type="button">
+<span>Book Now</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- CARD 3: Bajaj RE 4S Classic Tuk-Tuk -->
+<div class="bg-surface-container-lowest rounded-xl shadow-md overflow-hidden flex flex-col group hover:shadow-xl transition-shadow duration-300">
+<div class="relative bg-surface-container-low p-space-md aspect-[16/10] overflow-hidden flex items-center justify-center">
+<img class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300" data-alt="Iconic authentic Sri Lankan Bajaj RE 4S auto rickshaw tuk-tuk in dark green with black waterproof canvas canopy, custom retro leather seats, spotless side profile view" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAR9X0LQwU2Z8POXAqz5ivAjk7UMsY1TZAiD83lcCVYa_-ScbwBvF5urEe0aCfTj_RPC6K0Gkfo4QWHxqA4zurqR4pDV0fGVuSSarMkPO0Q3-ssMunABq9RQnwQ1zJ0MuqCjyXcJ307HaKe0ffB-lpdNFfrH_XvK_HrOgguVdQut9I9D_kaRJnWHMg90hboWZ30M008b_7SoK2xvcVdbWn_hywNll48eJhSD89fHMk">
+<div class="absolute top-3 left-3 bg-secondary-container text-on-secondary-fixed font-label-sm text-label-sm font-bold px-space-sm py-0.5 rounded-full flex items-center gap-1 shadow-sm">
+<span class="material-symbols-outlined text-[14px]">explore</span>
+              Ultimate Ceylon Adventure
+            </div>
+<div class="absolute bottom-3 right-3 bg-surface-container-lowest/90 backdrop-blur px-2 py-0.5 rounded font-label-sm text-label-sm text-outline flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px] text-secondary">star</span>
+<span>4.98 (312 reviews)</span>
+</div>
+</div>
+<div class="p-space-lg flex flex-col flex-1">
+<div class="flex items-start justify-between gap-space-xs mb-space-xs">
+<div>
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider block">Three-Wheeler</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Bajaj RE 4S Classic Tuk-Tuk</h3>
+</div>
+<span class="inline-flex items-center px-2 py-0.5 rounded bg-on-primary-container text-on-primary-fixed-variant text-label-sm font-semibold">Lesson Incl.</span>
+</div>
+<div class="flex flex-wrap gap-1.5 my-space-sm font-label-sm text-label-sm text-on-surface-variant">
+<span class="px-2 py-1 rounded bg-surface-container-low flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-outline">sports_score</span> 4-Speed Manual
+              </span>
+<span class="px-2 py-1 rounded bg-surface-container-low flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-outline">group</span> 3 Passengers
+              </span>
+<span class="px-2 py-1 rounded bg-surface-container-low flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-outline">speaker</span> Bluetooth Audio
+              </span>
+</div>
+<div class="bg-surface-container-low/60 rounded-lg p-space-sm flex items-baseline justify-between mb-space-sm">
+<div>
+<span class="font-label-md text-label-md text-outline">$18 / day</span>
+<span class="text-label-sm text-outline block">Daily rate</span>
+</div>
+<div class="text-right">
+<span class="font-headline-md text-headline-md font-bold text-primary">$72</span>
+<span class="font-label-sm text-label-sm text-primary font-semibold block">Total for 4 Days</span>
+</div>
+</div>
+<div class="bg-surface-container-low rounded-lg p-space-sm font-body-sm text-body-sm text-on-surface-variant space-y-1 mb-space-md">
+<div class="flex items-center gap-1.5 text-primary">
+<span class="material-symbols-outlined text-[16px]">check_circle</span>
+<span class="text-on-surface font-medium">Sri Lankan Tourist Tuk-Tuk Permit included</span>
+</div>
+<div class="flex items-center gap-1.5 text-primary">
+<span class="material-symbols-outlined text-[16px]">check_circle</span>
+<span>30-min Driving Lesson &amp; Test Session</span>
+</div>
+<div class="flex items-center gap-1.5 text-primary">
+<span class="material-symbols-outlined text-[16px]">check_circle</span>
+<span>Full Spare Wheel, Jack &amp; 24/7 Breakdown Recovery</span>
+</div>
+</div>
+<button class="w-full mt-auto inline-flex items-center justify-center gap-space-xs bg-primary text-on-primary py-space-sm rounded-lg font-label-lg text-label-lg font-semibold hover:bg-primary-container transition-colors" type="button">
+<span>Book Now</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- CARD 4: Vespa Primavera 125cc -->
+<div class="bg-surface-container-lowest rounded-xl shadow-md overflow-hidden flex flex-col group hover:shadow-xl transition-shadow duration-300">
+<div class="relative bg-surface-container-low p-space-md aspect-[16/10] overflow-hidden flex items-center justify-center">
+<img class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300" data-alt="Pristine mint pastel green Vespa Primavera 125cc vintage-styled modern scooter with tan leather seat and chrome rear luggage rack, bright ocean breeze lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC6fnk56iGZownswxXjrvoESdHzAeEqu3o9FUjXYQZEb85srTx_coJu9BVjWC4wQbXvkLa7RWtfNHg1wiLbPlnypJnncguhqYqsvT5nlBbp4bp5wonYmBKgto8YNCusqFqVDo26vvvsm1RymjWqt5DaEvZC122DlgC28b1lPnGcfWz67aWWZZESyrPs-ryyFONw8_c6Nt7-n5diYcEc8pPk4xUtzHk_p7N5dFHTZdA">
+<div class="absolute top-3 left-3 bg-secondary-container text-on-secondary-fixed font-label-sm text-label-sm font-bold px-space-sm py-0.5 rounded-full flex items-center gap-1 shadow-sm">
+<span class="material-symbols-outlined text-[14px]">surfing</span>
+              Coastal Premium Cruise
+            </div>
+<div class="absolute bottom-3 right-3 bg-surface-container-lowest/90 backdrop-blur px-2 py-0.5 rounded font-label-sm text-label-sm text-outline flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px] text-secondary">star</span>
+<span>4.91 (84 reviews)</span>
+</div>
+</div>
+<div class="p-space-lg flex flex-col flex-1">
+<div class="flex items-start justify-between gap-space-xs mb-space-xs">
+<div>
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider block">Retro Classic</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Vespa Primavera 125cc (Mint)</h3>
+</div>
+<span class="inline-flex items-center px-2 py-0.5 rounded bg-surface-container text-primary text-label-sm font-semibold">Boutique</span>
+</div>
+<div class="flex flex-wrap gap-1.5 my-space-sm font-label-sm text-label-sm text-on-surface-variant">
+<span class="px-2 py-1 rounded bg-surface-container-low flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-outline">shield</span> ABS Brakes
+              </span>
+<span class="px-2 py-1 rounded bg-surface-container-low flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-outline">chair</span> Tan Leather Seat
+              </span>
+<span class="px-2 py-1 rounded bg-surface-container-low flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-outline">luggage</span> Rear Chrome Rack
+              </span>
+</div>
+<div class="bg-surface-container-low/60 rounded-lg p-space-sm flex items-baseline justify-between mb-space-sm">
+<div>
+<span class="font-label-md text-label-md text-outline">$22 / day</span>
+<span class="text-label-sm text-outline block">Daily rate</span>
+</div>
+<div class="text-right">
+<span class="font-headline-md text-headline-md font-bold text-primary">$88</span>
+<span class="font-label-sm text-label-sm text-primary font-semibold block">Total for 4 Days</span>
+</div>
+</div>
+<div class="bg-surface-container-low rounded-lg p-space-sm font-body-sm text-body-sm text-on-surface-variant space-y-1 mb-space-md">
+<div class="flex items-center gap-1.5 text-primary">
+<span class="material-symbols-outlined text-[16px]">check_circle</span>
+<span class="text-on-surface font-medium">IDP + AAC Local Permit Endorsed</span>
+</div>
+<div class="flex items-center gap-1.5 text-primary">
+<span class="material-symbols-outlined text-[16px]">check_circle</span>
+<span>2 Premium Retro Helmets included</span>
+</div>
+<div class="flex items-center gap-1.5 text-primary">
+<span class="material-symbols-outlined text-[16px]">check_circle</span>
+<span>Free Surfboard Rack attachment on request</span>
+</div>
+</div>
+<button class="w-full mt-auto inline-flex items-center justify-center gap-space-xs bg-primary text-on-primary py-space-sm rounded-lg font-label-lg text-label-lg font-semibold hover:bg-primary-container transition-colors" type="button">
+<span>Book Now</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- CARD 5: Suzuki Wagon R FX Hybrid -->
+<div class="bg-surface-container-lowest rounded-xl shadow-md overflow-hidden flex flex-col group hover:shadow-xl transition-shadow duration-300">
+<div class="relative bg-surface-container-low p-space-md aspect-[16/10] overflow-hidden flex items-center justify-center">
+<img class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300" data-alt="Sleek silver Suzuki Wagon R FX Hybrid compact city car studio photography, pristine conditions, automatic transmission, clear windows and climate control badge" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDKh1rhGF-bt-0QrbsVsl3KSeZSEW0_Lg1gwXSsfctprhrWf8bM2WCgxxLJDwSvOz4HBUxXIK-FleAtTX0P-nxjDej0yqhUdZxHQJgzJRJsaqchmY0AaosF0-qXVGNMCSjP_DFkkD84tYBVKrZ8P-9NQnfN4Ru08pn7d5zL1qvo_mrcfWxVqWiqq8l8nwkOT8mD2wIJsxK7SpFovOeEXCdoMAxnKscqiAU4S8sHPwY">
+<div class="absolute top-3 left-3 bg-secondary-container text-on-secondary-fixed font-label-sm text-label-sm font-bold px-space-sm py-0.5 rounded-full flex items-center gap-1 shadow-sm">
+<span class="material-symbols-outlined text-[14px]">eco</span>
+              A/C Comfort &amp; Fuel Saver
+            </div>
+<div class="absolute bottom-3 right-3 bg-surface-container-lowest/90 backdrop-blur px-2 py-0.5 rounded font-label-sm text-label-sm text-outline flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px] text-secondary">star</span>
+<span>4.88 (142 reviews)</span>
+</div>
+</div>
+<div class="p-space-lg flex flex-col flex-1">
+<div class="flex items-start justify-between gap-space-xs mb-space-xs">
+<div>
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider block">Compact Hatchback</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Suzuki Wagon R FX Hybrid</h3>
+</div>
+<span class="inline-flex items-center px-2 py-0.5 rounded bg-surface-container text-primary text-label-sm font-semibold">Self-Drive</span>
+</div>
+<div class="flex flex-wrap gap-1.5 my-space-sm font-label-sm text-label-sm text-on-surface-variant">
+<span class="px-2 py-1 rounded bg-surface-container-low flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-outline">group</span> 5 Seats
+              </span>
+<span class="px-2 py-1 rounded bg-surface-container-low flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-outline">ac_unit</span> High Power A/C
+              </span>
+<span class="px-2 py-1 rounded bg-surface-container-low flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-outline">electric_bolt</span> Mild Hybrid
+              </span>
+</div>
+<div class="bg-surface-container-low/60 rounded-lg p-space-sm flex items-baseline justify-between mb-space-sm">
+<div>
+<span class="font-label-md text-label-md text-outline">$32 / day</span>
+<span class="text-label-sm text-outline block">Daily rate</span>
+</div>
+<div class="text-right">
+<span class="font-headline-md text-headline-md font-bold text-primary">$128</span>
+<span class="font-label-sm text-label-sm text-primary font-semibold block">Total for 4 Days</span>
+</div>
+</div>
+<div class="bg-surface-container-low rounded-lg p-space-sm font-body-sm text-body-sm text-on-surface-variant space-y-1 mb-space-md">
+<div class="flex items-center gap-1.5 text-primary">
+<span class="material-symbols-outlined text-[16px]">check_circle</span>
+<span class="text-on-surface font-medium">Standard Car IDP / Sri Lanka AAC Verification</span>
+</div>
+<div class="flex items-center gap-1.5 text-primary">
+<span class="material-symbols-outlined text-[16px]">check_circle</span>
+<span>Unlimited Islandwide Mileage</span>
+</div>
+<div class="flex items-center gap-1.5 text-primary">
+<span class="material-symbols-outlined text-[16px]">check_circle</span>
+<span>$100 Refundable Deposit</span>
+</div>
+</div>
+<button class="w-full mt-auto inline-flex items-center justify-center gap-space-xs bg-primary text-on-primary py-space-sm rounded-lg font-label-lg text-label-lg font-semibold hover:bg-primary-container transition-colors" type="button">
+<span>Book Now</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- CARD 6: Toyota KDH High-Roof Commuter Van -->
+<div class="bg-surface-container-lowest rounded-xl shadow-md overflow-hidden flex flex-col group hover:shadow-xl transition-shadow duration-300">
+<div class="relative bg-surface-container-low p-space-md aspect-[16/10] overflow-hidden flex items-center justify-center">
+<img class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300" data-alt="Toyota KDH High-Roof Luxury Commuter passenger van in clean metallic white finish, tinted privacy glass, high ceiling interior visible through side windows, daylight perspective" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCV63iz0xZlwWX7Q3J4vOEa0sKw12Ex_XUw6F2IRnCrcGYHyiOm0QNbXuKwGudWglV7ud8o6aZ6JQ2DrmjegLPRWSzQn2XrFpw4j6uYpMC3bXU-aFL_IapMUbskHCm47c7r3I4Y8r7kds8BOdoNg92hf-sNFlSzI0EbnJ2RHLpWN1Jaa5wRX0QlPWD8XixVZm07qN-bi4erj0U1b_9GFijq9TAe8bomGR9quWYJ9PA">
+<div class="absolute top-3 left-3 bg-secondary-container text-on-secondary-fixed font-label-sm text-label-sm font-bold px-space-sm py-0.5 rounded-full flex items-center gap-1 shadow-sm">
+<span class="material-symbols-outlined text-[14px]">groups</span>
+              Family &amp; Surf Group
+            </div>
+<div class="absolute bottom-3 right-3 bg-surface-container-lowest/90 backdrop-blur px-2 py-0.5 rounded font-label-sm text-label-sm text-outline flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px] text-secondary">star</span>
+<span>4.97 (220 reviews)</span>
+</div>
+</div>
+<div class="p-space-lg flex flex-col flex-1">
+<div class="flex items-start justify-between gap-space-xs mb-space-xs">
+<div>
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider block">Touring Van</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Toyota KDH High-Roof Commuter</h3>
+</div>
+<span class="inline-flex items-center px-2 py-0.5 rounded bg-on-primary-container text-on-primary-fixed-variant text-label-sm font-semibold">Chauffeur Opt.</span>
+</div>
+<div class="flex flex-wrap gap-1.5 my-space-sm font-label-sm text-label-sm text-on-surface-variant">
+<span class="px-2 py-1 rounded bg-surface-container-low flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-outline">airline_seat_recline_extra</span> 10-12 Seats
+              </span>
+<span class="px-2 py-1 rounded bg-surface-container-low flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-outline">mode_fan</span> Dual Zone A/C
+              </span>
+<span class="px-2 py-1 rounded bg-surface-container-low flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-outline">luggage</span> 8 Large Bags
+              </span>
+</div>
+<div class="bg-surface-container-low/60 rounded-lg p-space-sm flex items-baseline justify-between mb-space-sm">
+<div>
+<span class="font-label-md text-label-md text-outline">$75 / day</span>
+<span class="text-label-sm text-outline block">Daily rate</span>
+</div>
+<div class="text-right">
+<span class="font-headline-md text-headline-md font-bold text-primary">$300</span>
+<span class="font-label-sm text-label-sm text-primary font-semibold block">Total for 4 Days</span>
+</div>
+</div>
+<div class="bg-surface-container-low rounded-lg p-space-sm font-body-sm text-body-sm text-on-surface-variant space-y-1 mb-space-md">
+<div class="flex items-center gap-1.5 text-primary">
+<span class="material-symbols-outlined text-[16px]">check_circle</span>
+<span class="text-on-surface font-medium">Self-Drive or Licensed English Chauffeur</span>
+</div>
+<div class="flex items-center gap-1.5 text-primary">
+<span class="material-symbols-outlined text-[16px]">check_circle</span>
+<span>Expressway Toll Tag Pre-Installed</span>
+</div>
+<div class="flex items-center gap-1.5 text-primary">
+<span class="material-symbols-outlined text-[16px]">check_circle</span>
+<span>Comprehensive Islandwide 24/7 Roadside Assistance</span>
+</div>
+</div>
+<button class="w-full mt-auto inline-flex items-center justify-center gap-space-xs bg-primary text-on-primary py-space-sm rounded-lg font-label-lg text-label-lg font-semibold hover:bg-primary-container transition-colors" type="button">
+<span>Book Now</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Rental Transparency & Trust Banner -->
+<section class="w-full bg-surface py-space-xl">
+<div class="max-w-[1280px] mx-auto px-margin-mobile lg:px-margin-desktop">
+<div class="bg-surface-container-lowest rounded-xl shadow-sm p-space-lg lg:p-space-xl">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-xl">
+<!-- Point 1 -->
+<div class="flex items-start gap-space-md">
+<div class="w-12 h-12 rounded-full bg-on-primary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary text-[24px]">assignment_turned_in</span>
+</div>
+<div>
+<h4 class="font-title-md text-title-md text-on-surface font-semibold mb-1">
+                AAC Tourist Permit Guarantee
+              </h4>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                We submit and collect your Sri Lanka temporary driving endorsement before your flight lands. Zero administrative paperwork on arrival.
+              </p>
+</div>
+</div>
+<!-- Point 2 -->
+<div class="flex items-start gap-space-md">
+<div class="w-12 h-12 rounded-full bg-on-primary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary text-[24px]">event_repeat</span>
+</div>
+<div>
+<h4 class="font-title-md text-title-md text-on-surface font-semibold mb-1">
+                Free Cancellation up to 48 Hours
+              </h4>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                Island itineraries shift. Enjoy zero-penalty full refunds up to 48 hours prior to vehicle hand-off across any Sri Lankan depot.
+              </p>
+</div>
+</div>
+<!-- Point 3 -->
+<div class="flex items-start gap-space-md">
+<div class="w-12 h-12 rounded-full bg-on-primary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary text-[24px]">pin_drop</span>
+</div>
+<div>
+<h4 class="font-title-md text-title-md text-on-surface font-semibold mb-1">
+                Flexible Islandwide Hub Drop-Off
+              </h4>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                Start at Colombo Airport (BIA), navigate down to Mirissa's surf coast, and leave the ride at our Ella Highlands depot without backtracking.
+              </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+<script>
+  // Dynamic header highlight enforcement
+  (function() {
+    const navLinks = document.querySelectorAll('header nav a');
+    navLinks.forEach(link => {
+      if (link.getAttribute('data-path') === 'vehicles' || link.textContent.trim().toLowerCase() === 'vehicles') {
+        link.classList.remove('text-on-surface-variant');
+        link.classList.add('text-primary', 'font-bold');
+      } else {
+        link.classList.remove('text-primary', 'font-bold');
+        link.classList.add('text-on-surface-variant');
+      }
+    });
+  })();
+</script></main><footer class="w-full bg-[#F8FAFC] border-t border-[#E2E8F0] mt-auto"><div class="max-w-[1280px] mx-auto px-margin-mobile lg:px-margin-desktop py-space-xl"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter mb-space-xl"><div class="space-y-space-sm"><div class="flex items-center gap-space-xs"><span class="font-headline-sm text-headline-sm font-bold text-on-surface tracking-tight">LankaDrive</span></div><p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">Premium overland transport across Sri Lanka. Curated self-drive rentals and licensed private chauffeur services with 24/7 tourist assistance.</p><div class="pt-space-xs"><div class="inline-flex items-center gap-space-xs px-space-md py-space-xs rounded-full bg-surface-container-lowest border border-[#E2E8F0] text-outline text-label-sm font-label-sm"><span class="material-symbols-outlined text-[16px] text-primary-container">verified_user</span><span>SSL 256-Bit Encrypted Secure Booking</span></div></div></div><div><h4 class="font-title-md text-title-md text-on-surface mb-space-md font-semibold">Quick Navigation</h4><ul class="space-y-space-xs font-body-sm text-body-sm text-on-surface-variant"><li><a class="hover:text-primary transition-colors" href="#">Fleet &amp; Rates</a></li><li><a class="hover:text-primary transition-colors" href="#">Private Chauffeur Tour</a></li><li><a class="hover:text-primary transition-colors" href="#">Self-Drive Permit Guide</a></li><li><a class="hover:text-primary transition-colors" href="#">Rental Protection Plans</a></li><li><a class="hover:text-primary transition-colors" href="#">Cancellation Policy</a></li></ul></div><div><h4 class="font-title-md text-title-md text-on-surface mb-space-md font-semibold">Islandwide Pickup Hubs</h4><ul class="space-y-space-xs font-body-sm text-body-sm text-on-surface-variant"><li class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-[16px] text-primary-container">flight</span><span>Colombo Airport BIA (Katunayake)</span></li><li class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-[16px] text-primary-container">fort</span><span>Galle Fort Heritage Hub</span></li><li class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-[16px] text-primary-container">surfing</span><span>Mirissa Beach Coastal Point</span></li><li class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-[16px] text-primary-container">landscape</span><span>Ella Town Highlands Station</span></li><li class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-[16px] text-primary-container">water_drop</span><span>Kandy Lake Central Hub</span></li></ul></div><div><h4 class="font-title-md text-title-md text-on-surface mb-space-md font-semibold">Tourist Assistance</h4><div class="space-y-space-sm font-body-sm text-body-sm text-on-surface-variant"><div class="p-space-md rounded-lg bg-surface-container-lowest border border-[#E2E8F0]"><span class="block font-label-sm text-label-sm text-outline uppercase tracking-wider mb-space-xs">24/7 Emergency Hotline</span><a class="font-title-md text-title-md font-bold text-primary flex items-center gap-space-xs hover:underline" href="tel:+94112345678"><span class="material-symbols-outlined text-[20px]">support_agent</span>+94 11 234 5678</a></div><p class="font-body-sm text-body-sm text-outline">Direct WhatsApp dispatch available for international travelers on arrival.</p></div></div></div><div class="border-t border-[#E2E8F0] pt-space-md flex flex-col sm:flex-row items-center justify-between gap-space-sm font-label-md text-label-md text-on-surface-variant"><p>© 2025 LankaDrive Mobility Ltd. All rights reserved.</p><div class="flex items-center gap-space-lg text-outline"><span>Sri Lanka Tourism Development Authority (SLTDA) Certified</span><span>•</span><a class="hover:text-primary transition-colors" href="#">Privacy Policy</a><span>•</span><a class="hover:text-primary transition-colors" href="#">Terms of Service</a></div></div></div></footer>
+
+</body></html>
